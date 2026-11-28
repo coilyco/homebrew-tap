@@ -1,57 +1,57 @@
 class Aos < Formula
   desc "Agent runtime composition root for Agentic OS"
   homepage "https://github.com/coilyco/agentic-os"
-  version "0.655.0"
+  version "0.656.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aos-darwin-arm64"
-    sha256 "b992b6c7e382b7d597bd43cb58121a017138393fa5f3bbc283b9cac706a4c424"
+    url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aos-darwin-arm64"
+    sha256 "0fabd0a89ce57726c1886440d8cd0ae670966f2113118c200cf66bb346bcb15a"
     resource "aoscompose" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aoscompose-darwin-arm64"
-      sha256 "b992b6c7e382b7d597bd43cb58121a017138393fa5f3bbc283b9cac706a4c424"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aoscompose-darwin-arm64"
+      sha256 "0fabd0a89ce57726c1886440d8cd0ae670966f2113118c200cf66bb346bcb15a"
     end
     resource "aosguard" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aosguard-darwin-arm64"
-      sha256 "39099aa59e8b1daec444f75823cacfe2f7fe6e9a122b9ce53c60941eecc670f9"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aosguard-darwin-arm64"
+      sha256 "811ac36a1354d0fd8d4d9064b33d0bac0cbdbdddf41f4a50cd92f1b67c1df43c"
     end
     resource "aterm" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aterm-darwin-arm64.app.tar.gz", using: :nounzip
-      sha256 "d885f35516ad863e5d621a062018c18b3de4b9426c78c65c1f23bc40b4dd2b8f"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aterm-darwin-arm64.app.tar.gz", using: :nounzip
+      sha256 "37902f7fc14d441ace68836fa7fcf1ed68783dbeb93aac4e6c3a8b4222840c78"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aos-linux-amd64"
-      sha256 "b6d795d229b7bf7ced44317d588b4b2542c9e47460d173a19824de38be010821"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aos-linux-amd64"
+      sha256 "a3d15eb801f2f64adab2e70146d26fb04d2dbec7d8a2845c4d9b1999f1094bbd"
       resource "aoscompose" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aoscompose-linux-amd64"
-        sha256 "b6d795d229b7bf7ced44317d588b4b2542c9e47460d173a19824de38be010821"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aoscompose-linux-amd64"
+        sha256 "a3d15eb801f2f64adab2e70146d26fb04d2dbec7d8a2845c4d9b1999f1094bbd"
       end
       resource "aosguard" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aosguard-linux-amd64"
-        sha256 "dc5d04b650dcb099e76099da94e4076b3b0a53313c80bc0476945257048153e0"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aosguard-linux-amd64"
+        sha256 "461c97f0cb92fb039622ca503b7ab856033ef6ba90f410b8b6e01508e13bc178"
       end
       resource "aterm" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aterm-linux-amd64"
-        sha256 "7622e00b2d3fb1f37b3848da83b3ed7cfc982534a4839da92e349f7efb38b02a"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aterm-linux-amd64"
+        sha256 "625cb344dadd94f8ef55297e3427ee437d388e1c931a7666fa819b95ca0e862f"
       end
     end
     on_arm do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aos-linux-arm64"
-      sha256 "23d8155c3863ca019bdb0237b6c7688b8caee9d0ba82e085ea9324d1a80bdefe"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aos-linux-arm64"
+      sha256 "4fe81871d8870fd8d12d9a913a49b54639a31ccd952d951079e0939012737fa3"
       resource "aoscompose" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aoscompose-linux-arm64"
-        sha256 "23d8155c3863ca019bdb0237b6c7688b8caee9d0ba82e085ea9324d1a80bdefe"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aoscompose-linux-arm64"
+        sha256 "4fe81871d8870fd8d12d9a913a49b54639a31ccd952d951079e0939012737fa3"
       end
       resource "aosguard" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aosguard-linux-arm64"
-        sha256 "af1db86a500c1907d05ed237a473e1d11823d83b4d4222dd1c6ad15b25b13424"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aosguard-linux-arm64"
+        sha256 "d3f505a43e21ae6d0648504f8aa43839e91977670c78588f021c972abe0b1678"
       end
       resource "aterm" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.655.0/aterm-linux-arm64"
-        sha256 "cef2ff66d860c71e8a43c5f1f34edc27182c69f411f69d3bd9ab30fbebafdeac"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.656.0/aterm-linux-arm64"
+        sha256 "7f780678ef3152d08411c96e34e0a032487941b2b5d0f2a55c5ab26e4435da88"
       end
     end
   end
