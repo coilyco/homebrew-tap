@@ -1,57 +1,57 @@
 class Aos < Formula
   desc "Agent runtime composition root for Agentic OS"
   homepage "https://github.com/coilyco/agentic-os"
-  version "0.790.0"
+  version "0.791.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aos-darwin-arm64"
-    sha256 "6bd155b929bd6326fb2803738fe303b96becc0f9c1138ec51e6ddb5fe0440cad"
+    url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aos-darwin-arm64"
+    sha256 "9730657b3e271b087ca1a18fef52d066ab1a8bb4362610a0cd95aaa5ced52d46"
     resource "aoscompose" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aoscompose-darwin-arm64"
-      sha256 "6bd155b929bd6326fb2803738fe303b96becc0f9c1138ec51e6ddb5fe0440cad"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aoscompose-darwin-arm64"
+      sha256 "9730657b3e271b087ca1a18fef52d066ab1a8bb4362610a0cd95aaa5ced52d46"
     end
     resource "aosguard" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aosguard-darwin-arm64"
-      sha256 "a5e42a8e224c7e8ba3f58c7205c78eda54cdaa0e4008f4013b08afe9ceb8707d"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aosguard-darwin-arm64"
+      sha256 "4d86b9fc60122ee8a75fbe415a837550dcc263b74eb939e47617c6fa2f1e3ccb"
     end
     resource "treehouse" do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/treehouse-darwin-arm64.app.tar.gz", using: :nounzip
-      sha256 "d43c3cecfdaf1799a69ade1511e6061913d059755aae8c1a667821717f23e439"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/treehouse-darwin-arm64.app.tar.gz", using: :nounzip
+      sha256 "469c09ab1db647cade1e08900506649e5b5dac2b84f29575f417787f50a3a935"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aos-linux-amd64"
-      sha256 "caff6611e5f6b774eccb8c650fd1e1d4ba14b2243d8578dfb500a53b25aa6851"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aos-linux-amd64"
+      sha256 "6c83e542594c8841e673e2bf80366e2a7575b5b18454e47d8a951b148f29906c"
       resource "aoscompose" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aoscompose-linux-amd64"
-        sha256 "caff6611e5f6b774eccb8c650fd1e1d4ba14b2243d8578dfb500a53b25aa6851"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aoscompose-linux-amd64"
+        sha256 "6c83e542594c8841e673e2bf80366e2a7575b5b18454e47d8a951b148f29906c"
       end
       resource "aosguard" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aosguard-linux-amd64"
-        sha256 "00c221566da147b716b8e9c3c54bc868e25fc9b8d184c2ee6cc5aae66a604725"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aosguard-linux-amd64"
+        sha256 "b1d5a8089c4185ab743290309c2b34005fe2f2ea3ad544c6879ebd21e7e94208"
       end
       resource "treehouse" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/treehouse-linux-amd64"
-        sha256 "20e45e20e61e7f29d50b58dc6453335698d905d600dcacf814c9bb9af80c2ef4"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/treehouse-linux-amd64"
+        sha256 "e4022e1232fe72bcbe34347f3a0fe1612607340574b48eef28113e9dcbad15f1"
       end
     end
     on_arm do
-      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aos-linux-arm64"
-      sha256 "bf48301850c673ce00c96e31d89a777f5091c1c02ca279cf05584fd422289bb7"
+      url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aos-linux-arm64"
+      sha256 "d77b79cff13885651dbc9123e9804ddf493737110d8b8882fa2b9c74889a03d6"
       resource "aoscompose" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aoscompose-linux-arm64"
-        sha256 "bf48301850c673ce00c96e31d89a777f5091c1c02ca279cf05584fd422289bb7"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aoscompose-linux-arm64"
+        sha256 "d77b79cff13885651dbc9123e9804ddf493737110d8b8882fa2b9c74889a03d6"
       end
       resource "aosguard" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/aosguard-linux-arm64"
-        sha256 "569475eac085cc9d05706499e8d969872e0503fadfadbf0a9c358550dd5bc4b0"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/aosguard-linux-arm64"
+        sha256 "9c827b032f5bd19887da48dd790daf959fe6183548ac95bdc7718783415a4a56"
       end
       resource "treehouse" do
-        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.790.0/treehouse-linux-arm64"
-        sha256 "b0ec13499e4c1ffdb022d5e05c0f6da548c3ee3c4c960ac8cb49e131da48cecb"
+        url "https://github.com/coilyco/agentic-os/releases/download/aos-v0.791.0/treehouse-linux-arm64"
+        sha256 "e936cb526eefb3bebf0d8173712ac1fb83aa895bb228100b50908b95fe04781f"
       end
     end
   end
