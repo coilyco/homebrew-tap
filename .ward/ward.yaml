@@ -1,9 +1,0 @@
-# Catalog metadata for the cross-repo knowledge graph, pinned at this path by
-# check_catalog_block. Dev verbs are justfile recipes, so there is no commands: block.
-
-catalog:
-  description: "Centralized Homebrew tap for coilyco-flight-deck tools."
-  dependsOn:
-    - coilyco-flight-deck/ward
-  providesApis:
-    - homebrew-formulas

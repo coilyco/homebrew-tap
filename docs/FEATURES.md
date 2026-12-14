@@ -11,7 +11,7 @@ verifies tagged release binaries from its upstream repo. None builds from
 source.
 
 - **[aos](../Formula/aos.rb)** - the agent runtime composition root, from
-  `coilyco-flight-deck/agentic-os`. Ships `aoscompose` and `aosward` alongside
+  `coilyco-flight-deck/agentic-os`. Ships `aoscompose`, `aosguard`, and `treehouse` alongside
   the `aos` binary.
 - **[agent-compose](../Formula/agent-compose.rb)** - Core Roster context
   composition for native agent harnesses, from a private release through
@@ -36,4 +36,4 @@ across `Formula/*.rb` and the download-strategy test pending a move to `just aud
 
 - [README.md](../README.md) - human-facing intro and quickstart.
 - [AGENTS.md](../AGENTS.md) - agent-facing operating rules.
-- [justfile](../justfile) - dev verbs, and [.ward/ward.yaml](../.ward/ward.yaml) - catalog metadata only.
+- [justfile](../justfile) - dev verbs.

@@ -16,7 +16,7 @@ Active formulae:
 
 - `Formula/umbra.rb` - tracks `coilyco-flight-deck/umbra` releases. Named `specgen` until the driver took the framework's name; the old formula is gone rather than aliased.
 - `Formula/agent-compose.rb` - tracks `coilyco/treehouse-servers` private `agent-compose-v*` releases through a credentialed download, and installs `acompose` alongside.
-- `Formula/aos.rb` - tracks `aos-v*` releases from `coilyco-flight-deck/agentic-os`, and installs `aoscompose` and `aosward` alongside.
+- `Formula/aos.rb` - tracks `aos-v*` releases from `coilyco-flight-deck/agentic-os`, and installs `aoscompose`, `aosguard`, and `treehouse` alongside.
 
 The `repo-recall`, `session-lattice`, `session-lattice-puller`, and `ward` formulae are gone, because their upstream repos are archived.
 
@@ -98,4 +98,3 @@ switching tasks, or ending a session. The remote is the only durable artifact.
 - [README.md](README.md) - human-facing intro and install steps.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
 - [justfile](justfile) - dev verbs.
-- [.ward/ward.yaml](.ward/ward.yaml) - catalog metadata only. Agents route through ward, not bare `brew`.

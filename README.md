@@ -34,7 +34,7 @@ here. Windows users take the same tools from the sibling
   and skill context an agent harness loads. Also installs `acompose`. From
   [treehouse-servers](https://github.com/coilyco/treehouse-servers), which is private.
 - [`aos`](Formula/aos.rb) - the agent runtime composition root. Also installs
-  `aoscompose` and `aosward`. From
+  `aoscompose`, `aosguard`, and `treehouse`. From
   [agentic-os](https://github.com/coilyco/agentic-os).
 
 Every formula downloads and checksum-verifies a tagged release binary. None
@@ -62,4 +62,3 @@ and `just audit` to run `brew audit --strict` across the tap.
 - [AGENTS.md](AGENTS.md) - agent-facing operating rules.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
 - [docs/homebrew-build.md](docs/homebrew-build.md) - build-time notes (GOPROXY bypass).
-- [.ward/ward.yaml](.ward/ward.yaml) - catalog metadata only.
