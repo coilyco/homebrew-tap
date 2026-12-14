@@ -1,27 +1,27 @@
 class Umbra < Formula
   desc "Generate guarded CLIs from KDL policy and committed API locks"
   homepage "https://github.com/coilyco/umbra"
-  version "0.272.0"
+  version "0.273.0"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/coilyco/umbra/releases/download/v0.272.0/umbra-darwin-amd64"
-      sha256 "e8715716c9413c80b2a16ed826bb29e6dc331fc831079d1c60e24180a30445d4"
+      url "https://github.com/coilyco/umbra/releases/download/v0.273.0/umbra-darwin-amd64"
+      sha256 "4d37aa73760cbb82a2d54344b935a8bed63422c6b56e1be2cb0bc3d4f52ab2bf"
     end
     on_arm do
-      url "https://github.com/coilyco/umbra/releases/download/v0.272.0/umbra-darwin-arm64"
-      sha256 "68789e0c5d90db94a0841d6d54c48d0a204f25ce33dcc3ca6a7678e8f1309265"
+      url "https://github.com/coilyco/umbra/releases/download/v0.273.0/umbra-darwin-arm64"
+      sha256 "6903e5abf6ed2f2107798cfa4fea0fea924f7e58ed4c769cb1763b5ce9520954"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/coilyco/umbra/releases/download/v0.272.0/umbra-linux-amd64"
-      sha256 "64af332907b8d086b997512f052b0c59f2a8664e2a476e739bc592ff324bd427"
+      url "https://github.com/coilyco/umbra/releases/download/v0.273.0/umbra-linux-amd64"
+      sha256 "f610c56db92054321c505b9e337097c345da21833d5c18038611052512306938"
     end
     on_arm do
-      url "https://github.com/coilyco/umbra/releases/download/v0.272.0/umbra-linux-arm64"
-      sha256 "2b37b414b7d195fad0af715b1d68d36a1021d2977f758f9c18d8551a03eabc2a"
+      url "https://github.com/coilyco/umbra/releases/download/v0.273.0/umbra-linux-arm64"
+      sha256 "f8db525dcaf1095afc0f2b25500d01a22ed50261ab9f7d6518be252a223cc52b"
     end
   end
 
