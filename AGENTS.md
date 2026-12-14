@@ -8,7 +8,7 @@ Orientation for fresh Claude / mobile sessions. Keep this short.
 
 ## Scope
 
-The centralized Homebrew tap for `coilyco-flight-deck/*` tools. Every `Formula/*.rb` file downloads and checksum-verifies tagged release binaries from its upstream forgejo repo. None builds from source.
+The centralized Homebrew tap for `coilyco-flight-deck/*` tools. Every `Formula/*.rb` file downloads and checksum-verifies tagged release binaries from its upstream GitHub repo. None builds from source.
 
 ## Project shape
 
@@ -22,7 +22,7 @@ The `repo-recall`, `session-lattice`, `session-lattice-puller`, and `ward` formu
 
 ## Release
 
-Upstream repos cut a tag. Their release pipeline rewrites the matching formula here via the forgejo Contents API, refreshing the release-asset URLs and the per-platform checksums. Once the bump lands on `main`, `brew upgrade` picks it up. This repo holds no release pipeline of its own, so it is only ever the write target for the upstream ones.
+Upstream repos cut a tag. Their release pipeline pushes the matching formula to this repo's `main`, refreshing the release-asset URLs and the per-platform checksums. Once the bump lands on `main`, `brew upgrade` picks it up. This repo holds no release pipeline of its own, so it is only ever the write target for the upstream ones.
 
 ## Repo boundaries
 
@@ -43,12 +43,11 @@ release assets, verified by checksum.
 
 ## Privileged ops
 
-Repository dev verbs run through the [`justfile`](justfile). Operator verbs (aws/ssm, tailscale, kubectl, forgejo) run through `aosguard ops <area>`. Enumerate them with `aosguard ops <area> describe` rather than guessing. Bare `brew`, `gh`, `aws`, and `kubectl` are denied by the harness.
+Repository dev verbs run through the [`justfile`](justfile). Operator verbs (aws/ssm, tailscale, kubectl) run through `aosguard ops <area>`. Enumerate them with `aosguard ops <area> describe` rather than guessing. Bare `brew`, `gh`, `aws`, and `kubectl` are denied by the harness.
 
 ## Cross-repo contracts
 
-Upstream `coilyco-flight-deck/*` repos rewrite their own formula here through
-the forgejo Contents API. This repo never reaches back into them.
+Upstream `coilyco/*` repos push their own formula here. This repo never reaches back into them.
 
 ## Validation
 
