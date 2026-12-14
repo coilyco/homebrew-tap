@@ -36,4 +36,4 @@ across `Formula/*.rb` and the download-strategy test pending a move to `just aud
 
 - [README.md](../README.md) - human-facing intro and quickstart.
 - [AGENTS.md](../AGENTS.md) - agent-facing operating rules.
-- [justfile](../justfile) - dev verbs, and [.ward/ward.yaml](../.ward/ward.yaml) - catalog metadata only.
+- [justfile](../justfile) - dev verbs.

@@ -99,4 +99,3 @@ switching tasks, or ending a session. The remote is the only durable artifact.
 - [README.md](README.md) - human-facing intro and install steps.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
 - [justfile](justfile) - dev verbs.
-- [.ward/ward.yaml](.ward/ward.yaml) - catalog metadata only. Agents route through ward, not bare `brew`.

@@ -62,4 +62,3 @@ and `just audit` to run `brew audit --strict` across the tap.
 - [AGENTS.md](AGENTS.md) - agent-facing operating rules.
 - [docs/FEATURES.md](docs/FEATURES.md) - inventory of what ships today.
 - [docs/homebrew-build.md](docs/homebrew-build.md) - build-time notes (GOPROXY bypass).
-- [.ward/ward.yaml](.ward/ward.yaml) - catalog metadata only.
