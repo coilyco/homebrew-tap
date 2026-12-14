@@ -34,7 +34,7 @@ here. Windows users take the same tools from the sibling
   and skill context an agent harness loads. Also installs `acompose`. From
   [agent-compose](https://forgejo.coilysiren.me/coilyco-flight-deck/agent-compose).
 - [`aos`](Formula/aos.rb) - the agent runtime composition root. Also installs
-  `aoscompose` and `aosward`. From
+  `aoscompose`, `aosguard`, and `treehouse`. From
   [agentic-os](https://forgejo.coilysiren.me/coilyco-flight-deck/agentic-os).
 
 Every formula downloads and checksum-verifies a tagged release binary. None
