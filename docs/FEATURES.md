@@ -5,8 +5,7 @@ whenever a formula is added, removed, or materially reshaped.
 
 ## Formulae
 
-Tap with `brew tap coilyco-flight-deck/tap https://github.com/coilyco/homebrew-tap`, then install with
-`brew install coilyco-flight-deck/tap/<formula>`. Every formula downloads and
+The fleet taps this as `coilyco-flight-deck/tap`. Every formula downloads and
 verifies tagged release binaries from its upstream repo. None builds from
 source.
 
@@ -34,6 +33,6 @@ across `Formula/*.rb` and the download-strategy test pending a move to `just aud
 
 ## See also
 
-- [README.md](../README.md) - human-facing intro and quickstart.
+- [README.md](../README.md) - human-facing intro.
 - [AGENTS.md](../AGENTS.md) - agent-facing operating rules.
 - [justfile](../justfile) - dev verbs.

@@ -1,27 +1,7 @@
 # homebrew-tap
 
-The Homebrew tap for every `coilyco` CLI. One tap to add, and each
-tool installs by name from there. macOS and Linux.
-
-## Install
-
-The tap name predates the move into the `coilyco` org, so brew cannot resolve the
-URL from it. Spell it out once:
-
-```sh
-brew tap coilyco-flight-deck/tap https://github.com/coilyco/homebrew-tap
-```
-
-Then install whichever tools you want:
-
-```sh
-brew install coilyco-flight-deck/tap/umbra
-brew install coilyco-flight-deck/tap/agent-compose
-brew install coilyco-flight-deck/tap/aos
-```
-
-`brew upgrade` picks up new versions once an upstream release lands its bump
-here. Windows users take the same tools from the sibling
+The Homebrew tap the fleet's macOS and Linux hosts install the `coilyco` CLIs
+from. Host convergence sets it up. The Windows sibling is
 [scoop-bucket](https://github.com/coilyco/scoop-bucket).
 
 ## What is in the tap
