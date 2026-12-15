@@ -3,7 +3,7 @@
 org = "coilyco"
 
 [tool.agentic-os.documentation-layout]
-band = "micro"
+band = "small"
 
 # The managed markers are stamped inside the pre-commit YAML and
 # cannot form a single top-of-file comment block.
