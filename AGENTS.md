@@ -14,7 +14,7 @@ The centralized Homebrew tap for `coilyco-flight-deck/*` tools. Every `Formula/*
 
 Active formulae:
 
-- `Formula/umbra.rb` - tracks `coilyco-flight-deck/umbra` releases. Named `specgen` until the driver took the framework's name; the old formula is gone rather than aliased.
+- `Casks/umbra.rb` - umbra's GoReleaser release writes it. `Formula/umbra.rb` is gone (COI-4983), so install with `brew install --cask`.
 - `Formula/agent-compose.rb` - tracks `coilyco/treehouse-servers` private `agent-compose-v*` releases through a credentialed download, and installs `acompose` alongside.
 - `Formula/aos.rb` - tracks `aos-v*` releases from `coilyco-flight-deck/agentic-os`, and installs `aoscompose`, `aosguard`, and `treehouse` alongside.
 

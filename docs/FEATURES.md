@@ -15,8 +15,8 @@ source.
 - **[agent-compose](../Formula/agent-compose.rb)** - Core Roster context
   composition for native agent harnesses, from a private release through
   Homebrew's own GitHub credentials ([build notes](homebrew-build.md)).
-- **[umbra](../Formula/umbra.rb)** - generates guarded CLIs from KDL policy and
-  committed API locks, from `coilyco-flight-deck/umbra`. Was `specgen` to v0.191.0.
+- **[umbra](../Casks/umbra.rb)** - a cask, not a formula. Generates guarded CLIs from KDL policy and
+  committed API locks, from `coilyco-flight-deck/umbra`.
 
 ## Release bump automation
 

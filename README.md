@@ -6,10 +6,9 @@ from. Host convergence sets it up. The Windows sibling is
 
 ## What is in the tap
 
-- [`umbra`](Formula/umbra.rb) - generates a standalone guarded CLI from KDL
+- [`umbra`](Casks/umbra.rb) - a cask, not a formula. Generates a standalone guarded CLI from KDL
   policy plus a committed lock, with no hand-written Go. From
-  [umbra](https://github.com/coilyco/umbra). Installed as
-  `specgen` before the driver took its framework's name.
+  [umbra](https://github.com/coilyco/umbra), whose release writes the cask.
 - [`agent-compose`](Formula/agent-compose.rb) - composes the role, doctrine,
   and skill context an agent harness loads. Also installs `acompose`. From
   [treehouse-servers](https://github.com/coilyco/treehouse-servers), which is private.
