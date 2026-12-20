@@ -6,28 +6,28 @@ cask "umbra" do
     end
   end
 
-  version "0.283.0"
+  version "0.284.0"
 
   on_macos do
     on_arm do
-      sha256 "cc464a3912f970d630b1fe3e44c3b9aa281567be5e7b032a2ce2c23b21730ffc"
+      sha256 "f78a0063fe54b365e8c6c82585a6460ebe8e16c2b0572ee40da3b484d0bf5ef7"
       url "https://github.com/coilyco/umbra/releases/download/v#{version}/umbra-darwin-arm64"
       binary "umbra-darwin-arm64", target: "umbra"
     end
     on_intel do
-      sha256 "98868b11b1544568554a1ae1d674986428610c09cc6a74829c4d5317908f0885"
+      sha256 "ba5721a570d9e676e0810ef275b225a88635132996ab71ac88a0add53b97f2ec"
       url "https://github.com/coilyco/umbra/releases/download/v#{version}/umbra-darwin-amd64"
       binary "umbra-darwin-amd64", target: "umbra"
     end
   end
   on_linux do
     on_arm do
-      sha256 "e9b42ca47a9d8d9825910e55b314d0b9f8481f6339d9235855a81cd14eb08041"
+      sha256 "728dfa298b922b8e92048c95eab674749d83708b9231ef598c9b68e82041b17f"
       url "https://github.com/coilyco/umbra/releases/download/v#{version}/umbra-linux-arm64"
       binary "umbra-linux-arm64", target: "umbra"
     end
     on_intel do
-      sha256 "733562effd258dc70fab248bb41e910f08185f33f333a6c0abb2b2e526b21401"
+      sha256 "2a584b3111a0e7d8b7b6dcd9e6e0dbc7b99eb683946f671d5461512030a66f54"
       url "https://github.com/coilyco/umbra/releases/download/v#{version}/umbra-linux-amd64"
       binary "umbra-linux-amd64", target: "umbra"
     end
