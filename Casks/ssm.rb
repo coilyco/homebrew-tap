@@ -1,6 +1,6 @@
 cask "ssm" do
-  version "0.1.1"
-  sha256 "d42952acb8cf184f41c6688a81add9618857fe357417d736e273cb0a4a59649d"
+  version "0.2.0"
+  sha256 "86add17bd3139173db1e7968513edd6db6357be6459eecb2c557213390313baa"
 
   url "https://github.com/coilyco/ssm-app/releases/download/v#{version}/SSM-#{version}-arm64.zip"
   name "SSM"
