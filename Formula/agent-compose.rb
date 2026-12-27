@@ -3,41 +3,41 @@ require_relative "../lib/private_github_release_download_strategy"
 class AgentCompose < Formula
   desc "Core Roster context composition for native agent harnesses"
   homepage "https://github.com/coilyco/treehouse-servers"
-  version "2.279.0"
+  version "2.280.0"
   license "MIT"
 
   # Private release, read with Homebrew's own GitHub credentials. COI-3302.
   # The seed roster installs into the prefix, so upgrades keep an edited one.
   resource "roster" do
-    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.279.0/agent-compose-roster.tar.gz",
+    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.280.0/agent-compose-roster.tar.gz",
     using: PrivateGitHubReleaseDownloadStrategy
-    sha256 "f8102328a53925278a5443025d83a0ff04e435e541dd605ac9b1d55991e71cf9"
+    sha256 "5159b4e35b36d279d39cbd9c2ddb2f9bb49c1ae0ef22dd74d53cfa525247f384"
   end
 
   # housecast composes at build time and never runs here, so the composed set
   # ships rather than the data behind it.
   resource "bundles" do
-    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.279.0/agent-compose-bundles.tar.gz",
+    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.280.0/agent-compose-bundles.tar.gz",
     using: PrivateGitHubReleaseDownloadStrategy
-    sha256 "590c27e57a4301800dbaf28462140f913fe47e19f5fd92fdfdd36165634924f3"
+    sha256 "acb10d2d1c2699723741042ae3ed100d217f6344945bed6e54389fe890c78adb"
   end
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.279.0/agent-compose-darwin-arm64",
+    url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.280.0/agent-compose-darwin-arm64",
     using: PrivateGitHubReleaseDownloadStrategy
-    sha256 "7f53b65e92f09cdb799374ba9967ee2e482710a89d15ef6706b4e02d90e16879"
+    sha256 "cf534bf6b8a7104719ff60d61068d7b9556e845002ba6931e25fc893a5972d4d"
   end
   on_linux do
     on_intel do
-      url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.279.0/agent-compose-linux-amd64",
+      url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.280.0/agent-compose-linux-amd64",
       using: PrivateGitHubReleaseDownloadStrategy
-      sha256 "4f2d046479b0ab126192d45cda4aff7052f0ab7bb60542d347a633cc99c10f88"
+      sha256 "ec7db7fe0f731ad0fa8e50a671a629874f20ca1bf7b85b13f65d67d00b1dc36c"
     end
     on_arm do
-      url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.279.0/agent-compose-linux-arm64",
+      url "https://github.com/coilyco/treehouse-servers/releases/download/agent-compose-v2.280.0/agent-compose-linux-arm64",
       using: PrivateGitHubReleaseDownloadStrategy
-      sha256 "d4fab87b8fa13c571a456942fa883110b2bead7c25af4f0ecccf367ee53fe5fd"
+      sha256 "3805f09f378b6edc04204b9c76338c4fb0302b6dda1661401f8d7e3d96041e21"
     end
   end
 
