@@ -10,13 +10,13 @@ verifies tagged release binaries from its upstream repo. None builds from
 source.
 
 - **[aos](../Formula/aos.rb)** - the agent runtime composition root, from
-  `coilyco-flight-deck/agentic-os`. Ships `aoscompose`, `aosguard`, and `treehouse` alongside
+  `coilyco/agentic-os`. Ships `aoscompose`, `aosguard`, and `treehouse` alongside
   the `aos` binary.
 - **[agent-compose](../Formula/agent-compose.rb)** - Core Roster context
   composition for native agent harnesses, from a private release through
   Homebrew's own GitHub credentials ([build notes](homebrew-build.md)).
 - **[umbra](../Casks/umbra.rb)** - a cask, not a formula. Generates guarded CLIs from KDL policy and
-  committed API locks, from `coilyco-flight-deck/umbra`.
+  committed API locks, from `coilyco/umbra`.
 
 ## Release bump automation
 
