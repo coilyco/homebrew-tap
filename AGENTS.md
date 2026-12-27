@@ -2,13 +2,13 @@
 ward:
   workflow: pull-request-and-merge
 ---
-# Agent instructions for `coilyco-flight-deck/homebrew-tap`
+# Agent instructions for `coilyco/homebrew-tap`
 
 Orientation for fresh Claude / mobile sessions. Keep this short.
 
 ## Scope
 
-The centralized Homebrew tap for `coilyco-flight-deck/*` tools. Every `Formula/*.rb` file downloads and checksum-verifies tagged release binaries from its upstream GitHub repo. None builds from source.
+The centralized Homebrew tap for `coilyco/*` tools. Every `Formula/*.rb` file downloads and checksum-verifies tagged release binaries from its upstream GitHub repo. None builds from source.
 
 ## Project shape
 
@@ -16,7 +16,7 @@ Active formulae:
 
 - `Casks/umbra.rb` - umbra's GoReleaser release writes it. `Formula/umbra.rb` is gone (COI-4983), so install with `brew install --cask`.
 - `Formula/agent-compose.rb` - tracks `coilyco/treehouse-servers` private `agent-compose-v*` releases through a credentialed download, and installs `acompose` alongside.
-- `Formula/aos.rb` - tracks `aos-v*` releases from `coilyco-flight-deck/agentic-os`, and installs `aoscompose`, `aosguard`, and `treehouse` alongside.
+- `Formula/aos.rb` - tracks `aos-v*` releases from `coilyco/agentic-os`, and installs `aoscompose`, `aosguard`, and `treehouse` alongside.
 
 The `repo-recall`, `session-lattice`, `session-lattice-puller`, and `ward` formulae are gone, because their upstream repos are archived.
 

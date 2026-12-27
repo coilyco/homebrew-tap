@@ -1,6 +1,6 @@
 ---
 name: repo-homebrew-tap
-description: Homebrew tap for coilyco-flight-deck tools with automated formula updates. Triggers - homebrew-tap, automation, devops, homebrew
+description: Homebrew tap for coilyco tools with automated formula updates. Triggers - homebrew-tap, automation, devops, homebrew
 ---
 
 # repo-homebrew-tap
