@@ -1,0 +1,38 @@
+# Point Casks/ssm.rb at ssm-app's latest release and open the pull request.
+# Runs on the tap's own token. See scripts/ssm-cask-bump.sh.
+name: ssm-cask
+
+on:
+  schedule:
+    - cron: "23 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ssm-cask
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/checkout@v6
+        with:
+          repository: coilyco/ssm-app
+          path: ssm-app
+          persist-credentials: false
+
+      - name: Bump the ssm cask when it is behind
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: bash scripts/ssm-cask-bump.sh "$GITHUB_WORKSPACE/ssm-app"
