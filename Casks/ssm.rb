@@ -1,13 +1,12 @@
 cask "ssm" do
-  version "0.2.0"
-  sha256 "86add17bd3139173db1e7968513edd6db6357be6459eecb2c557213390313baa"
+  version "0.3.0"
+  sha256 "83554387f9f8968ed23efd6eeb9b99f33180cf4089384c5857ddcb21d113be88"
 
-  url "https://github.com/coilyco/ssm-app/releases/download/v#{version}/SSM-#{version}-arm64.zip"
+  url "https://github.com/coilyco/ssm-app/releases/download/v#{version}/SSM-#{version}-universal.zip"
   name "SSM"
   desc "Native app for AWS SSM Parameter Store"
   homepage "https://github.com/coilyco/ssm-app"
 
-  depends_on arch: :arm64
   depends_on macos: :sonoma
 
   app "SSM.app"
